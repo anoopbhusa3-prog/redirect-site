@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://kumari-band-showcase.lovable.app",
+      "permanent": true
+    }
+  ]
+}
